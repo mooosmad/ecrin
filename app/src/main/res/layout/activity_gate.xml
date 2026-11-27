@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/gate_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gate_backdrop"
+    android:padding="24dp">
+
+    <Button
+        android:id="@+id/gate_retry"
+        style="@style/VerrouButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/gate_retry_button"
+        android:fontFamily="sans-serif-medium"
+        android:minHeight="54dp"
+        android:paddingStart="26dp"
+        android:paddingEnd="26dp"
+        android:text="@string/gate_retry"
+        android:textColor="#F2F4FF"
+        android:textSize="17sp"
+        android:visibility="invisible" />
+</FrameLayout>

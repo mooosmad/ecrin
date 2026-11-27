@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Écrin</string>
+    <string name="gate_enabled">Protection à l’ouverture activée</string>
+    <string name="gate_enabled_hint">Ouvre les applis sélectionnées depuis leur icône habituelle. Android demandera ton authentification.</string>
+    <string name="gate_disabled">Autorise la protection à l’ouverture</string>
+    <string name="gate_disabled_hint">Dans Accessibilité, active Écrin. Le service détecte quelle appli s’ouvre sans lire le contenu de l’écran.</string>
+    <string name="open_accessibility">Ouvrir Accessibilité</string>
+    <string name="app_gate_service_description">Détecte l’appli qui passe au premier plan pour masquer l’écran et demander l’authentification Android. Le contenu de l’écran reste inaccessible à Écrin.</string>
+    <string name="search_apps">Rechercher une appli</string>
+    <string name="no_apps">Aucune appli à afficher.</string>
+    <string name="no_results">Aucune appli ne correspond à ta recherche.</string>
+    <string name="status_protected">Authentification à l’ouverture</string>
+    <string name="status_pending">Protection en attente d’activation</string>
+    <string name="action_lock">Verrouiller</string>
+    <string name="action_remove">Retirer le verrou</string>
+    <string name="auth_lock">Confirmer le verrouillage</string>
+    <string name="auth_remove">Retirer le verrouillage</string>
+    <string name="auth_open">Déverrouiller l’appli</string>
+    <string name="gate_retry">Nouvelle tentative</string>
+    <string name="auth_unavailable">Authentification Android indisponible.</string>
+    <string name="device_lock_title">Configure un verrouillage d’écran</string>
+    <string name="device_lock_message">Ajoute un code, un schéma ou un mot de passe dans les paramètres Android, puis réessaie.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+</resources>
